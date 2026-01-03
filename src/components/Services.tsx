@@ -5,32 +5,32 @@ import { useRef } from 'react';
 const services = [
   {
     name: 'Tattoos',
-    image: 'https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=600&h=800&fit=crop',
+    image: '/Tattoos image.jpg',
     description: 'Permanent and temporary tattoos with custom designs by expert artists',
   },
   {
     name: 'Piercings',
-    image: 'https://images.unsplash.com/photo-1535346511395-6d610d3e5f1c?w=600&h=800&fit=crop',
+    image: '/piercing image 2.jpg',
     description: 'Professional piercing services with premium, safe jewelry options',
   },
   {
     name: 'Eyebrow Tattooing',
-    image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=800&fit=crop',
+    image: '/eyebrow tattooing.jpg',
     description: 'Microblading and eyebrow tattoo services for perfect brows',
   },
   {
     name: 'Tattoo Removal',
-    image: 'https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=600&h=800&fit=crop',
+    image: '/Tattoo removal.jpg',
     description: 'Safe and effective laser tattoo removal services',
   },
   {
     name: 'Tattoo Recovery',
-    image: 'https://images.unsplash.com/photo-1590246814883-55516d8c2efd?w=600&h=800&fit=crop',
+    image: '/Tattoo recovery.jpg',
     description: 'Cover-ups and tattoo recovery to transform old ink',
   },
   {
     name: 'Body Art',
-    image: 'https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=600&h=800&fit=crop',
+    image: '/Body Art.jpg',
     description: 'Creative body art for events, parties, and special occasions',
   },
 ];
@@ -95,7 +95,7 @@ const Services = () => {
               <motion.img
                 src={service.image}
                 alt={service.name}
-                className="w-full h-full object-cover"
+                className={`w-full h-full object-cover${service.name === 'Piercings' ? ' object-center' : ''}`}
                 initial={{ scale: 1 }}
                 whileHover={{ scale: 1.15 }}
                 transition={{ duration: 0.7, ease: 'easeOut' }}

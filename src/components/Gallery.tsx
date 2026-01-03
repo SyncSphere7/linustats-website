@@ -4,12 +4,12 @@ import { useRef } from 'react';
 import { ArrowRight, Plus } from 'lucide-react';
 
 const galleryImages = [
-  'https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=600&h=600&fit=crop',
-  'https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=600&h=600&fit=crop',
-  'https://images.unsplash.com/photo-1542856391-010fb87dcfed?w=600&h=600&fit=crop',
-  'https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=600&h=600&fit=crop',
-  'https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=600&h=600&fit=crop',
-  'https://images.unsplash.com/photo-1612459284970-e8f027596582?w=600&h=600&fit=crop',
+  '/Gallery 1.jpg',
+  '/Gallery 2.jpg',
+  '/Gallery 7.jpg',
+  '/Gallery 4.jpg',
+  '/Gallery 5.jpg',
+  '/Gallery 6.jpg',
 ];
 
 const Gallery = () => {

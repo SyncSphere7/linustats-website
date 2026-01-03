@@ -3,18 +3,18 @@ import { Clock, MapPin } from 'lucide-react';
 import { useRef } from 'react';
 
 const tattooImages = [
-  'https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1590246814883-55516d8c2efd?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1542856391-010fb87dcfed?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1612459284970-e8f027596582?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1594125674956-61a9b49c8ecc?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1604176354204-9268737828e4?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1475180098004-ca77a66827be?w=400&h=500&fit=crop',
-  'https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=400&h=500&fit=crop',
+  '/hero-section/hero1.jpg',
+  '/hero-section/hero2.jpg',
+  '/hero-section/hero3.jpg',
+  '/hero-section/hero4.jpg',
+  '/hero-section/hero5.jpg',
+  '/hero-section/hero6.jpg',
+  '/hero-section/hero7.jpg',
+  '/hero-section/hero8.jpg',
+  '/hero-section/hero9.jpg',
+  '/hero-section/hero10.jpg',
+  '/hero-section/hero11.jpg',
+  '/hero-section/hero12.jpg',
 ];
 
 // Individual parallax speeds for each image (varies between rows)

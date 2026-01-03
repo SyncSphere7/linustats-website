@@ -63,7 +63,7 @@ const BookingForm = () => {
                 { icon: Phone, label: 'Phone number:', value: '+256-755-817-178 / +256-777-017-284', isPhone: true },
                 { icon: MapPin, label: 'Address:', value: 'Plot 1 Bukoto Street, Kamwokya, Kampala, Uganda' },
                 { icon: Clock, label: 'Studio Hours:', value: 'Monday to Sunday', subValue: '8:00 am - 10:00 pm' },
-                { icon: Mail, label: 'Email:', value: 'booking@linustattoostudio.com', isLink: true },
+                { icon: Mail, label: 'Email:', value: 'bookings@linustattoostudio.com', isLink: true },
               ].map((item, index) => (
                 <motion.div 
                   key={item.label}
